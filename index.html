@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>SIFURRAH - EAU de SUVACU</title>
+        <link rel="stylesheet" href="/style/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+        <script src="/script/script.js" defer></script>
+    </head>
+
+    <body>
+        <!-- Conteúdo principal com tag semântica apropriada -->
+        <main id="conteudo-principal">
+            <!-- Cabeçalho com tag semântica apropriada -->
+            <header class="cabecalho-produto">
+                <div class="marca-logo">
+                    <!-- h1 corrigido para ser o principal da página -->
+                    <h1 class="logo-sifurrah">SIFURRAH</h1>
+                    <p class="slogan-marca">Fragrâncias Exclusivas de Luxo</p>
+                </div>
+
+                <div class="container-cabecalho">
+                    <div class="imagem-principal">
+                        <!-- Alt text descritivo e contextual -->
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=500&fit=crop&crop=center&q=80"
+                            alt="Frasco elegante do perfume Essencia de Suvãcu da SIFURRAH, em vidro dourado com design sofisticado, sobre fundo neutro" class="foto-produto">
+                        <!-- Div com papel semântico definido -->
+                        <div class="badges-produto" role="list" aria-label="Selos do produto">
+                            <!-- Spans com contexto semântico -->
+                            <span class="badge novo" role="listitem">
+                                <span role="img" aria-label="Novo" aria-hidden="true">🆕</span> LANÇAMENTO
+                            </span>
+                            <span class="badge melhor-vendido" role="listitem">
+                                <span role="img" aria-label="Troféu" aria-hidden="true">🏆</span> Nº1 EM VENDAS
+                            </span>
+                            <span class="badge exclusivo" role="listitem">
+                                <span role="img" aria-label="Diamante" aria-hidden="true">💎</span> EDIÇÃO LIMITADA
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="info-cabecalho">
+                        <div class="titulo-produto">
+                            <!-- h2 corrigido para seguir hierarquia após h1 -->
+                            <h2 class="nome-perfume">Essencia DE SUVACU</h2>
+                            <p class="subtitulo-perfume">O Perfume dos Sonhos</p>
+                        </div>
+
+                        <div class="propaganda-principal">
+                            <p class="frase-impacto">"Uma fragrância que desperta mistério e sedução a cada borrifo"</p>
+                            <p class="descricao-luxo">Criado pelos melhores perfumistas franceses com ingredientes raros
+                                e preciosos. Uma experiência olfativa única que marca sua presença por onde você passa.
+                            </p>
+                        </div>
+
+                        <div class="credenciais-produto">
+                            <!-- Avaliação com contexto semântico -->
+                            <div class="avaliacao-estrelas" role="img" aria-label="Avaliação 4,8 de 5 estrelas">
+                                <span class="estrelas" aria-hidden="true">★★★★★</span>
+                                <span class="texto-avaliacao">4,8 de 5 estrelas | 2.847 clientes satisfeitos</span>
+                            </div>
+
+                            <!-- Lista de prêmios com estrutura semântica -->
+                            <ul class="premios-reconhecimentos" role="list">
+                                <li class="premio" role="listitem">
+                                    <span role="img" aria-label="Troféu" aria-hidden="true">🏆</span>
+                                    Melhor Fragrância Feminina 2024
+                                </li>
+                                <li class="premio" role="listitem">
+                                    <span role="img" aria-label="Estrela" aria-hidden="true">🌟</span>
+                                    Revista Vogue Beauty Awards
+                                </li>
+                            </ul>
+
+                            <div class="disponibilidade">
+                                <!-- Informação urgente com marcação semântica -->
+                                <p class="estoque-urgencia" role="alert" aria-live="polite">
+                                    <span role="img" aria-label="Raio" aria-hidden="true">⚡</span>
+                                    Apenas 7 unidades restantes em estoque
+                                </p>
+                                <p class="frete-info">
+                                    <span role="img" aria-label="Caminhão" aria-hidden="true">🚚</span>
+                                    Frete grátis para todo Brasil acima de R$ 200
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banner de oferta com papel semântico -->
+                <section class="oferta-especial" aria-labelledby="banner-oferta">
+                    <div class="banner-oferta">
+                        <span class="texto-oferta">
+                            <span role="img" aria-label="Fogo" aria-hidden="true">🔥</span>
+                            OFERTA ESPECIAL: 10% de desconto à vista no PIX
+                        </span>
+                        <span class="tempo-limitado">Por tempo limitado!</span>
+                    </div>
+                </section>
+            </header>
+
+            <!-- Seção de informações com tag semântica apropriada -->
+            <section class="secao-info" aria-labelledby="titulo-produto-info">
+                <!-- h2 corrigido para hierarquia apropriada -->
+                <h2 id="titulo-produto-info">Informações do Produto</h2>
+
+                <div class="info-produto">
+                    <div class="descricao-principal">
+                        <!-- PROBLEMA: h3 usado sem h2 anterior -->
+                        <h3>Descrição</h3>
+                        <p>O Essencia de Suvacu é uma fragrância envolvente que combina notas florais de jasmim e rosas
+                            com toques cítricos de bergamota italiana. Perfeito para ocasiões especiais, desperta
+                            confiança e
+                            elegância.</p>
+                    </div>
+
+                    <div class="grid-info">
+                        <div class="card-info">
+                            <h3><span role="img" aria-label="Flor" aria-hidden="true">🌸</span> Notas Olfativas</h3>
+                            <!-- Lista com estrutura semântica apropriada -->
+                            <dl>
+                                <dt><strong>Notas de Topo:</strong></dt>
+                                <dd>Bergamota, Limão Siciliano, Pêra</dd>
+                                <dt><strong>Notas de Coração:</strong></dt>
+                                <dd>Jasmim, Rosa Damascena, Peônia</dd>
+                                <dt><strong>Notas de Fundo:</strong></dt>
+                                <dd>Sândalo, Âmbar, Almíscar Branco</dd>
+                            </dl>
+                        </div>
+
+                        <div class="card-info">
+                            <h3><span role="img" aria-label="Prancheta" aria-hidden="true">📋</span> Especificações Técnicas</h3>
+                            <!-- Lista com estrutura semântica apropriada -->
+                            <ul>
+                                <li>Concentração: Eau de Parfum 20%</li>
+                                <li>Fixação: 8 a 12 horas</li>
+                                <li><span role="img" aria-label="Troféu" aria-hidden="true">🏆</span> Melhor Fragrância Feminina 2024</li>
+                                <li><span role="img" aria-label="Caixa" aria-hidden="true">📦</span> Embalagem premium</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="avaliacoes-destaque">
+                        <h3><span role="img" aria-label="Estrela" aria-hidden="true">⭐</span> O que dizem nossos clientes</h3>
+                        <!-- Depoimento com estrutura semântica de artigo -->
+                        <article class="depoimento-cliente">
+                            <!-- Alt text descritivo -->
+                            <img src="/img/nonno.tiff" alt="Marc Nonno, cliente satisfeito da SIFURRAH" class="foto-cliente" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <!-- Citação com tag semântica apropriada -->
+                            <blockquote>
+                                <p>"Antes eu passava qualquer paninho molhado, agora me transformei com Sifurrah"</p>
+                                <cite>- Marc Nonno, Turim - Itália</cite>
+                            </blockquote>
+                        </article>
+
+                        <!-- Depoimento com estrutura semântica de artigo -->
+                        <article class="depoimento-cliente">
+                            <!-- Citação com tag semântica apropriada -->
+                            <blockquote>
+                                <p>"Perfume maravilhoso que elimina qualquer cheiro de "curry" do meu corpo. Minha
+                                    namorada vai ao delírio"
+                                </p>
+                                <cite>- Baran Gaum, Istambul - Turquia</cite>
+                            </blockquote>
+                            <!-- Alt text descritivo -->
+                            <img src="/img/baran.tiff" alt="Baran Gaum, cliente satisfeito da SIFURRAH" class="foto-cliente" loading="lazy"
+                                onerror="this.style.display='none'">
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de compra com tag semântica apropriada -->
+            <section id="secao-compra" class="secao-compra" aria-labelledby="titulo-compra">
+                <!-- h2 correto para hierarquia -->
+                <h2 id="titulo-compra">
+                    <span role="img" aria-label="Carrinho de compras" aria-hidden="true">🛒</span>
+                    Fazer Pedido
+                </h2>
+
+                <!-- Formulário com atributos de acessibilidade -->
+                <form novalidate aria-labelledby="titulo-compra">
+                    <!-- Barra de progresso com atributos ARIA -->
+                    <div class="progresso-form">
+                        <div class="barra-progresso" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do formulário">
+                            <div class="progresso-atual" style="width: 25%"></div>
+                        </div>
+                        <span class="texto-progresso">Passo <span id="passo-atual">1</span> de 4</span>
+                    </div>
+
+                    <!-- Resumo do pedido com contexto semântico e atualizações em tempo real -->
+                    <aside class="resumo-pedido" aria-labelledby="titulo-resumo" aria-live="polite">
+                        <h3 id="titulo-resumo">
+                            <span role="img" aria-label="Documento" aria-hidden="true">📄</span>
+                            Resumo do Seu Pedido
+                        </h3>
+                        <div class="resumo-visual">
+                            <!-- Alt text descritivo -->
+                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=150&h=200&fit=crop&crop=center&q=90"
+                                alt="Miniatura do perfume Essencia de Suvãcu para resumo do pedido" class="produto-resumo" id="imagem-resumo">
+                            <!-- Lista de definições com estrutura semântica -->
+                            <dl class="detalhes-pedido">
+                                <dt>Produto:</dt>
+                                <dd id="produto-selecionado">Perfume Essencia de Suvacu 50ml</dd>
+
+                                <dt>Quantidade:</dt>
+                                <dd id="quantidade-selecionada">1 unidade</dd>
+
+                                <dt>Subtotal:</dt>
+                                <dd id="subtotal">R$ 299,90</dd>
+
+                                <dt>
+                                    <span role="img" aria-label="Dinheiro" aria-hidden="true">💰</span>
+                                    Desconto à vista (PIX):
+                                </dt>
+                                <dd id="desconto" class="destaque-desconto">R$ 29,99 (10%)</dd>
+
+                                <dt><strong>Total à vista:</strong></dt>
+                                <dd id="total-avista" class="total-destaque"><strong>R$ 269,91</strong></dd>
+
+                                <dt>
+                                    <span role="img" aria-label="Cartão de crédito" aria-hidden="true">💳</span>
+                                    Ou parcelado:
+                                </dt>
+                                <dd id="parcelamento">6x de R$ 49,98 sem juros</dd>
+                            </dl>
+                        </div>
+                    </aside>
+
+                    <!-- PASSO 1 PRIMEIRO (CORRETO!) -->
+                    <!-- Fieldset com legend apropriada -->
+                    <fieldset class="passo-compra passo-1">
+                        <legend><strong>Passo 1: Escolha o tamanho do perfume</strong></legend>
+
+                        <p class="instrucao">Selecione uma das opções abaixo:</p>
+
+                        <!-- Grupo de radio buttons com estrutura semântica e labels -->
+                        <div class="opcoes-tamanho" role="radiogroup" aria-labelledby="titulo-tamanho" aria-required="true">
+                            <input type="radio" id="tamanho-50ml" name="tamanho" value="50" data-preco="299.90" checked aria-describedby="desc-50ml">
+                            <label for="tamanho-50ml" class="opcao-tamanho">
+                                <div class="tamanho-visual">
+                                    <!-- Alt text descritivo -->
+                                    <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=80&h=100&fit=crop&crop=center&q=90"
+                                        alt="Frasco de 50ml do perfume Essencia de Suvãcu" class="mini-frasco">
+                                </div>
+                                <div class="tamanho-info">
+                                    <strong>50 mililitros - R$ 299,90</strong>
+                                    <span class="descricao-opcao" id="desc-50ml">Tamanho ideal para experimentar</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" id="tamanho-75ml" name="tamanho" value="75" data-preco="399.90" aria-describedby="desc-75ml">
+                            <label for="tamanho-75ml" class="opcao-tamanho popular">
+                                <div class="tamanho-visual">
+                                    <!-- Alt text descritivo -->
+                                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=80&h=100&fit=crop&crop=center&q=90"
+                                        alt="Frasco de 75ml do perfume Essencia de Suvãcu" class="mini-frasco">
+                                </div>
+                                <div class="tamanho-info">
+                                    <strong>75 mililitros - R$ 399,90</strong>
+                                    <span class="descricao-opcao" id="desc-75ml">
+                                        <span role="img" aria-label="Fogo" aria-hidden="true">🔥</span>
+                                        MAIS POPULAR - Melhor custo benefício
+                                    </span>
+                                </div>
+                            </label>
+
+                            <input type="radio" id="tamanho-100ml" name="tamanho" value="100" data-preco="499.90" aria-describedby="desc-100ml">
+                            <label for="tamanho-100ml" class="opcao-tamanho melhor-valor">
+                                <div class="tamanho-visual">
+                                    <!-- Alt text descritivo -->
+                                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=80&h=100&fit=crop&crop=center&q=90"
+                                        alt="Frasco de 100ml do perfume Essencia de Suvãcu" class="mini-frasco">
+                                </div>
+                                <div class="tamanho-info">
+                                    <strong>100 mililitros - R$ 499,90</strong>
+                                    <span class="descricao-opcao" id="desc-100ml">
+                                        <span role="img" aria-label="Dinheiro" aria-hidden="true">💰</span>
+                                        MELHOR VALOR - Maior economia
+                                    </span>
+                                </div>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASSO 2 EM SEGUNDO (CORRETO!) -->
+                    <!-- Fieldset com legend apropriada -->
+                    <fieldset class="passo-compra passo-2">
+                        <legend><strong>Passo 2: Quantidade de produtos</strong></legend>
+
+                        <div class="quantidade-container">
+                            <!-- Select com label associado -->
+                            <label for="quantidade" class="label-quantidade">Quantos perfumes você deseja?</label>
+                            <select id="quantidade" name="quantidade" class="select-quantidade" aria-describedby="info-quantidade">
+                                <option value="1">1 perfume</option>
+                                <option value="2">2 perfumes</option>
+                                <option value="3">3 perfumes</option>
+                                <option value="4">4 perfumes</option>
+                                <option value="5">5 perfumes</option>
+                            </select>
+                            <p id="info-quantidade" class="ajuda">
+                                <span role="img" aria-label="Caixa" aria-hidden="true">📦</span>
+                                Máximo 5 unidades por pedido
+                            </p>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASSO 3 EM TERCEIRO (CORRETO!) -->
+                    <!-- Fieldset com legend apropriada -->
+                    <fieldset class="passo-compra passo-3">
+                        <legend><strong>Passo 3: Seus dados para entrega</strong></legend>
+
+                        <div class="form-grid">
+                            <div class="grupo-campo campo-completo">
+                                <!-- Input com label associado -->
+                                <label for="nome">
+                                    <span role="img" aria-label="Pessoa" aria-hidden="true">👤</span>
+                                    Nome completo *
+                                </label>
+                                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo"
+                                    autocomplete="name" aria-describedby="erro-nome" aria-required="true">
+                                <div id="erro-nome" class="mensagem-erro" role="alert" aria-live="polite"></div>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <!-- Input com label associado -->
+                                <label for="cep">
+                                    <span role="img" aria-label="Localização" aria-hidden="true">📍</span>
+                                    CEP *
+                                </label>
+                                <input type="text" id="cep" name="cep" placeholder="00000-000" required
+                                    autocomplete="postal-code" maxlength="9" aria-describedby="ajuda-cep erro-cep" aria-required="true">
+                                <p id="ajuda-cep" class="ajuda">Precisamos do CEP para calcular o frete</p>
+                                <div id="erro-cep" class="mensagem-erro" role="alert" aria-live="polite"></div>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <!-- Input com label associado -->
+                                <label for="endereco">
+                                    <span role="img" aria-label="Casa" aria-hidden="true">🏠</span>
+                                    Endereço completo
+                                </label>
+                                <input type="text" id="endereco" name="endereco"
+                                    placeholder="Rua, número, bairro, cidade" autocomplete="street-address">
+                            </div>
+
+                            <div class="grupo-campo">
+                                <!-- Input com label associado -->
+                                <label for="telefone">
+                                    <span role="img" aria-label="Telefone celular" aria-hidden="true">📱</span>
+                                    Telefone para contato
+                                </label>
+                                <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999"
+                                    autocomplete="tel" maxlength="15" aria-describedby="ajuda-telefone">
+                                <p id="ajuda-telefone" class="ajuda">Para contato sobre a entrega</p>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <!-- Input com label associado -->
+                                <label for="email">
+                                    <span role="img" aria-label="Email" aria-hidden="true">📧</span>
+                                    E-mail
+                                </label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com"
+                                    autocomplete="email">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- PASSO 4 POR ÚLTIMO (CORRETO!) -->
+                    <!-- Fieldset com legend apropriada -->
+                    <fieldset class="passo-compra passo-4">
+                        <legend><strong>Passo 4: Confirmar pedido</strong></legend>
+
+                        <div class="info-pagamento">
+                            <!-- h4 corrigido para hierarquia -->
+                            <h4 id="titulo-pagamento">
+                                <span role="img" aria-label="Cartão de crédito" aria-hidden="true">💳</span>
+                                Formas de pagamento aceitas
+                            </h4>
+                            <!-- Grupo de radio buttons com estrutura semântica -->
+                            <fieldset class="metodos-pagamento">
+                                <legend class="sr-only">Escolha a forma de pagamento</legend>
+                                <div role="radiogroup" aria-labelledby="titulo-pagamento" aria-required="true">
+                                    <!-- Input com label associado -->
+                                    <input type="radio" id="pagamento-cartao" name="pagamento" value="cartao" aria-describedby="desc-cartao">
+                                    <label for="pagamento-cartao" class="metodo-pagamento" id="desc-cartao">
+                                        <span role="img" aria-label="Cartão de crédito" aria-hidden="true">💳</span>
+                                        Cartão de crédito
+                                    </label>
+
+                                    <!-- Input com label associado -->
+                                    <input type="radio" id="pagamento-pix" name="pagamento" value="pix" checked aria-describedby="desc-pix">
+                                    <label for="pagamento-pix" class="metodo-pagamento destaque" id="desc-pix">
+                                        <span role="img" aria-label="PIX" aria-hidden="true">🔄</span>
+                                        PIX (10% desconto)
+                                    </label>
+
+                                    <!-- Input com label associado -->
+                                    <input type="radio" id="pagamento-boleto" name="pagamento" value="boleto" aria-describedby="desc-boleto">
+                                    <label for="pagamento-boleto" class="metodo-pagamento" id="desc-boleto">
+                                        <span role="img" aria-label="Documento" aria-hidden="true">📄</span>
+                                        Boleto bancário
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+
+                        <!-- Botão com contexto semântico -->
+                        <button type="button" id="finalizar-pedido" class="botao-principal" onclick="finalizarPedido()" aria-describedby="garantias-lista">
+                            <span role="img" aria-label="Carrinho de compras" aria-hidden="true">🛒</span>
+                            FINALIZAR PEDIDO - <span id="valor-final">R$ 269,91</span>
+                        </button>
+
+                        <!-- Lista de garantias com estrutura semântica -->
+                        <ul class="garantias" id="garantias-lista" role="list">
+                            <li class="garantia-item" role="listitem">
+                                <span role="img" aria-label="Marca de verificação" aria-hidden="true">✓</span>
+                                Garantia de 30 dias
+                            </li>
+                            <li class="garantia-item" role="listitem">
+                                <span role="img" aria-label="Caminhão" aria-hidden="true">🚚</span>
+                                Frete grátis acima de R$ 200
+                            </li>
+                            <li class="garantia-item" role="listitem">
+                                <span role="img" aria-label="Raio" aria-hidden="true">⚡</span>
+                                Entrega em 3-5 dias úteis
+                            </li>
+                        </ul>
+                    </fieldset>
+                </form>
+            </section>
+
+            <!-- Seção de sucesso com contexto semântico -->
+            <section id="mensagem-sucesso" class="oculto secao-sucesso" role="alert" aria-live="assertive" aria-labelledby="titulo-sucesso">
+                <div class="icone-sucesso" role="img" aria-label="Sucesso">✅</div>
+                <!-- h2 corrigido para hierarquia apropriada -->
+                <h2 id="titulo-sucesso">Pedido Realizado com Sucesso!</h2>
+
+                <div class="detalhes-sucesso">
+                    <p><strong><span role="img" aria-label="Festa" aria-hidden="true">🎉</span> Parabéns!</strong> Seu pedido do Perfume Essencia de
+                        Suvacu foi confirmado.</p>
+
+                    <div class="card-pedido">
+                        <!-- Lista de definições com estrutura semântica -->
+                        <dl>
+                            <dt><span role="img" aria-label="Prancheta" aria-hidden="true">📋</span> Número do pedido:</dt>
+                            <dd id="numero-pedido">SIFU12345</dd>
+
+                            <dt><span role="img" aria-label="Dinheiro" aria-hidden="true">💰</span> Total pago:</dt>
+                            <dd id="total-pago">R$ 269,91</dd>
+
+                            <dt><span role="img" aria-label="Caminhão" aria-hidden="true">🚚</span> Prazo de entrega:</dt>
+                            <dd>3 a 5 dias úteis</dd>
+                        </dl>
+                    </div>
+
+                    <p><span role="img" aria-label="Email" aria-hidden="true">📧</span> Você receberá um e-mail com os detalhes do pedido e o código
+                        de rastreamento.</p>
+
+                    <button type="button" onclick="novaCompra()" class="botao-secundario">
+                        <span role="img" aria-label="Atualizar" aria-hidden="true">🔄</span> Fazer Nova Compra
+                    </button>
+                </div>
+            </section>
+        </main>
+    </body>
+
+</html>
